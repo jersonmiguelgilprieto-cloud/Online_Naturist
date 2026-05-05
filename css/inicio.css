@@ -1,0 +1,120 @@
+/* Fondo */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+  height: 100vh;
+
+  background-image: url('../css/fondo_inicio.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 200px;
+}
+
+/* Contenedor tipo glass */
+.phone {
+  width: 360px;
+  padding: 30px 25px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.title {
+  text-align: center;
+  color: #2f4f1f;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* Logo */
+.contenedorImagen {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 17px;
+  color: #2f4f1f;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.2);
+
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(5px);
+
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border: 1px solid #4b6b2a;
+  box-shadow: 0 0 5px rgba(75,107,42,0.5);
+}
+
+/* Link */
+.link {
+  display: block;
+  margin: 10px 0;
+  font-size: 15px;
+  color: #4b6b2a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Botón */
+.btn {
+  width: 100%;
+  padding: 12px;
+
+  background: linear-gradient(135deg, #4b6b2a, #6f8f3a);
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #3e5923, #5d7a30);
+  transform: scale(1.03);
+}

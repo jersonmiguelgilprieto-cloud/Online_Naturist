@@ -1,0 +1,102 @@
+/* Fondo general */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+  height: 100vh;
+  background-image: url('../css/fondo_registro2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 200px;
+}
+
+/* Contenedor del formulario (efecto vidrio) */
+.phone {
+  width: 360px;
+  padding: 30px 25px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.title {
+  text-align: center;
+  color: #2f4f1f;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Grupos */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  font-size: 17px;
+  color: #2f4f1f;
+  font-weight: 500;
+}
+
+/* Inputs */
+input {
+  width: 94%;
+  padding: 10px;
+  margin-top: 5px;
+
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.2);
+
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(5px);
+
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Quitar flechas de los inputs numéricos (cédula) */
+/* Chrome, Safari, Edge, Opera */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Efecto al escribir */
+input:focus {
+  border: 1px solid #4b6b2a;
+  box-shadow: 0 0 5px rgba(75,107,42,0.5);
+}
+
+/* Botón */
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+
+  background: linear-gradient(135deg, #4b6b2a, #6f8f3a);
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover botón */
+.btn:hover {
+  background: linear-gradient(135deg, #3e5923, #5d7a30);
+  transform: scale(1.03);
+}

@@ -1,0 +1,93 @@
+.fondo {
+    background: linear-gradient(#F4EDE1, #a0937c);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 400px;
+    margin: 60px auto;
+    background: linear-gradient(to bottom, #FFFFFF, #E8D8C3);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* TITULO */
+.container2 {
+    background:#1F4D2B;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* SUBTEXTO */
+.container3 {
+    background: #F4EDE1;
+    color: #2E2E2E;
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 4px solid #C8872A;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* FORMULARIO */
+.card {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #2E6F40;
+}
+
+/* BOTÓN */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #C8872A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a96d1f;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;      /* controla el tamaño */
+    height: 35px;
+    object-fit: contain; /* evita que se deforme */
+}
+.header{
+   background: #F4EDE1;
+}

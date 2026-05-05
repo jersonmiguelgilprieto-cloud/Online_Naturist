@@ -1,0 +1,98 @@
+.fondo {
+    background: linear-gradient(#F4EDE1, #a0937c);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.header-tienda {
+    background-color: #2f4f1f;
+    color: #fff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header-tienda .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.header-tienda .left img {
+    width: 45px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.header-tienda .right a {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.header-tienda .right a:hover {
+    text-decoration: underline;
+}
+
+.panel-tienda {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #2f4f1f;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin: 5px 0;
+}
+
+.acciones-lista ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.acciones-lista li {
+    margin-bottom: 10px;
+}
+
+.acciones-lista a {
+    color: #2f4f1f;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.acciones-lista a:hover {
+    text-decoration: underline;
+}
+
+.descripcion-box {
+    background: #f9faf9;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    white-space: pre-line;
+}
+
+.titulo {
+    display: flex;
+    flex-direction: column;
+    /* texto en columna */
+}

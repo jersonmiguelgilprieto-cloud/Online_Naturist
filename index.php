@@ -30,7 +30,7 @@ if ($result && $result->num_rows > 0) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Online_Naturist - Marketplace de Tiendas Naturistas</title>
+  <title>Online Naturist - Marketplace de Tiendas Naturistas</title>
 
   <!-- Estilos base -->
   <link rel="stylesheet" href="css/styles.css">
